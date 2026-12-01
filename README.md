@@ -5,6 +5,7 @@ I work where product and technical decisions meet: I figure out what's actually 
 
 - 8+ years on mission-critical platforms, including the Olympic Games management platform (100,000+ people coordinated for Milano-Cortina 2026) and the real-time Frejus tunnel management system
 - Former startup CTO and co-founder
+- Building [MDotion](https://github.com/MDotion/mdotion), an open-source VS Code and Cursor extension to read and edit any Markdown file like a Notion page
 - Building TIIVO, a B2B SaaS that helps sellers close more proposals
 
 **Stack:** TypeScript · Angular · React / Next.js · Node.js / NestJS · PostgreSQL · Docker · Google Cloud
